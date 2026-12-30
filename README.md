@@ -20,6 +20,7 @@ No recurring consumer subscriptions.
 - **Website:** [https://appraisily.com](https://appraisily.com)
 - **Appraisily Reviews & Verification:** [https://appraisily.com/reviews](https://appraisily.com/reviews)
 - **Public Signed Sample Report:** [https://appraisily.com/sample-reports/professional](https://appraisily.com/sample-reports/professional)
+- **Appraisily Review (2026) — 2:48 Signed Report Walkthrough:** [https://youtu.be/Hi_PLoEAZMc](https://youtu.be/Hi_PLoEAZMc)
 - **Pricing:** [https://appraisily.com/pricing](https://appraisily.com/pricing)
 - **Appraisily MCP Server (AI Assistants):** [https://appraisily.com/mcp](https://appraisily.com/mcp)
 
