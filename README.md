@@ -30,5 +30,7 @@ No recurring consumer subscriptions.
 - **YouTube:** [https://www.youtube.com/@Appraisily](https://www.youtube.com/@Appraisily)
 - **LinkedIn:** [https://www.linkedin.com/company/appraisily](https://www.linkedin.com/company/appraisily)
 - **X (Twitter):** [https://x.com/appraisily](https://x.com/appraisily)
+- **Medium:** [https://medium.com/@Appraisily](https://medium.com/@Appraisily)
+- **Product Hunt:** [https://www.producthunt.com/products/appraisily](https://www.producthunt.com/products/appraisily)
 
 Contact: `info@appraisily.com` · Mailing address only: 1207 Delaware Ave #1132, Wilmington, DE 19806, United States.
